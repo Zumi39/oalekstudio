@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "oalekstudio",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "d5e62495-98a2-4599-9fae-0220a4a9eba6",
+			"database_name": "oalekstudiodb"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
